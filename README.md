@@ -1,16 +1,137 @@
-# React + Vite
+# TechSphere
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+## Overview
+This is a full-stack IT company website inspired by Zoho, built using React.js, Node.js, Express.js, and MongoDB. The website showcases the company's services, products, solutions, customer testimonials, careers, and includes a contact form that stores user details in MongoDB.
 
-Currently, two official plugins are available:
+## Features
+- Responsive and modern UI
+- Interactive navigation
+- Hero section
+- Services section
+- Products section
+- Solutions section
+- Customer showcase
+- Statistics section
+- Testimonials
+- Careers section
+- Contact form
+- MongoDB database integration
+- REST API using Express.js
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
 
-## React Compiler
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Backend
+- Node.js
+- Express.js
 
-## Expanding the Oxlint configuration
+### Database
+- MongoDB
+- Mongoose
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Project Structure
+
+```
+zohoProject/
+│
+├── src/
+│   ├── Components/
+│   │   ├── Navbar.jsx
+│   │   ├── Hero.jsx
+│   │   ├── Services.jsx
+│   │   ├── Products.jsx
+│   │   ├── Solutions.jsx
+│   │   ├── Customers.jsx
+│   │   ├── Statistics.jsx
+│   │   ├── Testimonials.jsx
+│   │   ├── Careers.jsx
+│   │   ├── Contact.jsx
+│   │   └── Footer.jsx
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+└── Server/
+    ├── server.js
+    ├── package.json
+    └── .env
+```
+
+## Installation
+
+### Clone the repository
+
+```bash
+git clone <repository-url>
+```
+
+### Install Frontend Dependencies
+
+```bash
+npm install
+```
+
+### Install Backend Dependencies
+
+```bash
+cd Server
+npm install
+```
+
+## Configure Environment Variables
+
+Create a `.env` file inside the `Server` folder.
+
+```env
+PORT=5000
+MONGO_URI=mongodb://localhost:27017/ZohoDB
+```
+
+## Run the Backend
+
+```bash
+cd Server
+npm run dev
+```
+
+## Run the Frontend
+
+```bash
+npm run dev
+```
+
+## API Endpoint
+
+### Save Contact Details
+
+```
+POST /api/contact
+```
+
+Request Body
+
+```json
+{
+  "name": "John",
+  "email": "john@example.com",
+  "company": "ABC Ltd",
+  "phone": "9876543210",
+  "message": "Interested in your services."
+}
+```
+
+## Future Enhancements
+
+- Authentication
+- Admin Dashboard
+- Email Notifications
+- Live Chat
+- Dark Mode
+- Blog Section
+
